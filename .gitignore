@@ -1,0 +1,13 @@
+# Secrets
+.secrets/
+keys.env
+*.env
+
+# Dependencies
+node_modules/
+
+# macOS
+.DS_Store
+
+# Local RAG index and model cache
+.rag/
